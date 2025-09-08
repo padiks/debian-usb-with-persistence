@@ -222,7 +222,7 @@ This guide is licensed under the [Creative Commons Attribution-ShareAlike 4.0 In
 
 ## Contributing
 
-Contributions, suggestions, or corrections are welcome! Submit an issue or pull request.
+This guide is provided as a finished resource. No additional contributions are expected at this time.
 
 ---
 
